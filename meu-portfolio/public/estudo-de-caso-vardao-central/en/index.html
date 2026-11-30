@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vardão Central: case study | Matheus Francisco</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta name="description" content="How I built the system an authorized Husqvarna dealer uses at the counter, in sales, finance and inventory, and how I rebuilt the old ERP’s rules in it.">
+  <meta name="description" content="How I conceived and led the system an authorized Husqvarna dealer uses at the counter, in sales, finance and inventory, and how the old ERP’s rules were rebuilt in it.">
   <link rel="canonical" href="https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/en/">
   <link rel="alternate" hreflang="pt-BR" href="https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/">
   <link rel="alternate" hreflang="en" href="https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/en/">
@@ -51,7 +51,7 @@
       <h1>Vardão Central</h1>
       <p class="lead">The management system that Vardão Máquinas, an authorized Husqvarna dealer in Limeira, Brazil, uses every day at the counter, in sales, finance and inventory. It started as a parts catalog for the counter and now takes over parts of the store’s old ERP, starting with finance.</p>
       <ul class="meta">
-        <li><strong>Role</strong>Solo development, on my own initiative and alongside my role as a Sales Representative: requirements, business rules, architecture, implementation, testing and maintenance</li>
+        <li><strong>Role</strong>Conceived and led by me, on my own initiative and alongside my role as a Sales Representative: requirements, business rules, acceptance criteria, architecture approval and maintenance, with implementation by AI agents under my specification</li>
         <li><strong>Company</strong>Vardão Máquinas, where I work</li>
         <li><strong>Period</strong>Built since August 2026</li>
         <li><strong>Status</strong>In daily use in the store’s operation</li>
@@ -71,13 +71,13 @@
 
     <section>
       <h2>Responsibilities</h2>
-      <p>I built Vardão Central on my own, from requirements to daily use in the store:</p>
+      <p>I conceived and led Vardão Central, from requirements to daily use in the store. Implementation is done by AI agents under my specification and approval (harness engineering):</p>
       <ul class="plain">
-        <li><strong>Requirements and business rules.</strong> I gathered the needs with the people who use it, in the store itself, and turned them into rules, flows and tests.</li>
-        <li><strong>Architecture and data.</strong> I designed the architecture (front end, API, queue and database) and modeled the data in PostgreSQL with Prisma.</li>
-        <li><strong>Full-stack implementation.</strong> React and TypeScript front end and a Node.js and Express API, with the counter, sales, finance and inventory modules.</li>
+        <li><strong>Requirements and business rules.</strong> I gathered the needs with the people who use it, in the store itself, and turned them into rules, flows and acceptance criteria.</li>
+        <li><strong>Architecture and data.</strong> I defined the requirements and approved the architecture (front end, API, queue and database) and the data model in PostgreSQL with Prisma.</li>
+        <li><strong>Full-stack implementation.</strong> React and TypeScript front end and a Node.js and Express API, with the counter, sales, finance and inventory modules, implemented by AI agents under my specification.</li>
         <li><strong>Integrations.</strong> The manufacturer’s public portal, PDF catalog reading through a queue, AI restricted to a closed list of parts and the import of the old ERP’s data.</li>
-        <li><strong>Testing, deployment and maintenance.</strong> I wrote the test suites, set up CI and deployment (Vercel, Render and Supabase) and keep evolving and fixing the system in use.</li>
+        <li><strong>Testing, deployment and maintenance.</strong> Automated tests and CI are the gate for every change, which I review and approve before it ships (Vercel, Render and Supabase). I keep evolving and fixing the system in use.</li>
       </ul>
     </section>
 

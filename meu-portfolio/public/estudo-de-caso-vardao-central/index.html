@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vardão Central: estudo de caso | Matheus Francisco</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta name="description" content="Como construí, sozinho, o sistema que uma revenda Husqvarna usa no balcão, no comercial, no financeiro e no estoque, e como reconstruí nele as regras do ERP antigo.">
+  <meta name="description" content="Como idealizei e conduzi o sistema que uma revenda Husqvarna usa no balcão, no comercial, no financeiro e no estoque, e como as regras do ERP antigo foram reconstruídas nele.">
   <link rel="canonical" href="https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/">
   <link rel="alternate" hreflang="pt-BR" href="https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/">
   <link rel="alternate" hreflang="en" href="https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/en/">
@@ -51,7 +51,7 @@
       <h1>Vardão Central</h1>
       <p class="lead">O sistema de gestão que a Vardão Máquinas, revenda autorizada Husqvarna em Limeira, usa todos os dias no balcão, no comercial, no financeiro e no estoque. Começou como um catálogo de peças para o balcão e hoje assume partes do trabalho do ERP antigo da loja, a começar pelo financeiro.</p>
       <ul class="meta">
-        <li><strong>Papel</strong>Desenvolvimento individual, por iniciativa própria e em paralelo ao cargo de Vendedor: levantamento, regras de negócio, arquitetura, implementação, testes e manutenção</li>
+        <li><strong>Papel</strong>Idealização e condução do projeto, por iniciativa própria e em paralelo ao cargo de Vendedor: levantamento, regras de negócio, critérios de aceite, aprovação da arquitetura e manutenção, com implementação por agentes de IA sob a minha especificação</li>
         <li><strong>Empresa</strong>Vardão Máquinas, onde trabalho</li>
         <li><strong>Período</strong>Desenvolvido desde agosto de 2026</li>
         <li><strong>Situação</strong>Em uso diário na operação da loja</li>
@@ -71,13 +71,13 @@
 
     <section>
       <h2>Responsabilidades</h2>
-      <p>Desenvolvi o Vardão Central sozinho, do levantamento ao uso diário na loja:</p>
+      <p>Idealizei e conduzi o Vardão Central, do levantamento ao uso diário na loja. A implementação é feita por agentes de IA sob a minha especificação e aprovação (harness engineering):</p>
       <ul class="plain">
-        <li><strong>Levantamento e regras de negócio.</strong> Levantei as necessidades com quem usa, na própria loja, e as transformei em regras, fluxos e testes.</li>
-        <li><strong>Arquitetura e dados.</strong> Desenhei a arquitetura (front-end, API, fila e banco) e modelei os dados em PostgreSQL com Prisma.</li>
-        <li><strong>Implementação full-stack.</strong> Front-end em React e TypeScript e API em Node.js e Express, com os módulos de balcão, comercial, financeiro e estoque.</li>
+        <li><strong>Levantamento e regras de negócio.</strong> Levantei as necessidades com quem usa, na própria loja, e as transformei em regras, fluxos e critérios de aceite.</li>
+        <li><strong>Arquitetura e dados.</strong> Defini os requisitos e aprovei a arquitetura (front-end, API, fila e banco) e o modelo de dados em PostgreSQL com Prisma.</li>
+        <li><strong>Implementação full-stack.</strong> Front-end em React e TypeScript e API em Node.js e Express, com os módulos de balcão, comercial, financeiro e estoque, implementados por agentes de IA sob a minha especificação.</li>
         <li><strong>Integrações.</strong> Consulta ao portal público da fabricante, leitura de catálogos em PDF por fila, IA restrita a uma lista fechada de peças e importação dos dados do ERP antigo.</li>
-        <li><strong>Testes, publicação e manutenção.</strong> Escrevi as suítes de testes, configurei o CI e a publicação (Vercel, Render e Supabase) e sigo evoluindo e corrigindo o sistema em uso.</li>
+        <li><strong>Testes, publicação e manutenção.</strong> Os testes automatizados e o CI são o portão de cada mudança, que eu reviso e aprovo antes de publicar (Vercel, Render e Supabase). Sigo evoluindo e corrigindo o sistema em uso.</li>
       </ul>
     </section>
 

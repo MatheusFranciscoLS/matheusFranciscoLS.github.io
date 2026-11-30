@@ -77,7 +77,7 @@ export const content = {
       title: 'Matheus Francisco | Desenvolvedor Full-Stack Júnior',
       jobTitle: 'Desenvolvedor Full-Stack Júnior',
       description:
-        'Desenvolvedor Full-Stack Júnior em Limeira (SP). React, TypeScript, Node.js, Java, Spring Boot e PostgreSQL. Desenvolvi sozinho o sistema de gestão que uma revenda de máquinas usa todos os dias.',
+        'Desenvolvedor Full-Stack Júnior em Limeira (SP). React, TypeScript, Node.js, Java, Spring Boot e PostgreSQL. Idealizei e conduzi o sistema de gestão que uma revenda de máquinas usa todos os dias.',
       ogAlt: 'Matheus Francisco, Desenvolvedor Full-Stack Júnior, com a tela de balcão do Vardão Central, sistema que ele desenvolveu e que está em uso diário.',
     },
     ui: {
@@ -97,8 +97,8 @@ export const content = {
       place: 'Limeira, SP',
       availTag: 'Aberto a oportunidades',
       availRoles: 'Full-Stack e Java Backend Júnior',
-      lead: 'Minha experiência une tecnologia e negócio. Trabalho no balcão de revendas de máquinas desde 2017 e programo desde 2022. Na loja onde trabalho, desenvolvi sozinho o sistema que hoje atende o balcão, o comercial, o financeiro e o estoque.',
-      leadShort: 'No balcão de revendas de máquinas desde 2017 e programando desde 2022. Desenvolvi sozinho o sistema que a loja onde trabalho usa todos os dias.',
+      lead: 'Minha experiência une tecnologia e negócio. Trabalho no balcão de revendas de máquinas desde 2017 e programo desde 2022. Na loja onde trabalho, idealizei e conduzi o sistema que hoje atende o balcão, o comercial, o financeiro e o estoque.',
+      leadShort: 'No balcão de revendas de máquinas desde 2017 e programando desde 2022. Idealizei e conduzi o sistema que a loja onde trabalho usa todos os dias.',
       focus: 'Meu foco é o desenvolvimento de aplicações full-stack, do banco de dados à interface.',
       facts: [
         ['Cargos', 'Full-Stack Júnior, Java Backend Júnior, Backend Júnior e Desenvolvedor de Software Júnior'],
@@ -156,11 +156,11 @@ export const content = {
         name: 'Vardão Central',
         kind: 'Sistema de gestão de uma revenda de máquinas, em uso diário',
         type: 'Em uso diário',
-        facts: ['Projeto individual, por iniciativa própria', 'Em uso diário', 'Iniciado em agosto de 2026', 'Código privado'],
+        facts: ['Idealizado e conduzido por mim, por iniciativa própria', 'Em uso diário', 'Iniciado em agosto de 2026', 'Código privado'],
         problem:
           'Para responder "qual é a peça e quanto custa", o balcão abria um catálogo em PDF, uma planilha de preços e um ERP antigo. Um código errado virava devolução, e as vendas e o financeiro ficavam em outro sistema.',
         role:
-          'Desenvolvi o sistema sozinho, por iniciativa própria e em paralelo ao meu cargo de Vendedor: levantei as necessidades na própria loja, transformei-as em regras de negócio, desenhei a arquitetura e o banco de dados, implementei o front-end e a API, escrevi os testes e cuido da publicação e da manutenção.',
+          'Idealizei e conduzi o sistema por iniciativa própria e em paralelo ao meu cargo de Vendedor: levantei as necessidades na própria loja e as transformei em regras de negócio e critérios de aceite. A implementação é feita por agentes de IA sob a minha especificação e aprovação (harness engineering): eu defino as regras, aprovo as decisões de arquitetura e do banco de dados, e os testes automatizados e o CI são o portão de cada mudança. Cuido da publicação e da manutenção.',
         modules: [
           ['Balcão', 'Busca por código, peça, modelo ou PNC, vista explodida do catálogo e orçamento em PDF e WhatsApp.'],
           ['Comercial', 'CRM com quadro de negociações, ranking de clientes, cross selling e reativação de clientes parados.'],
@@ -364,9 +364,9 @@ export const content = {
         { when: '2022 a 2024', what: 'Técnico em Desenvolvimento de Sistemas', where: 'SENAI "Luiz Varga", Limeira', text: 'Concluído em dezembro de 2024. TCC: Economia Solidária, em equipe.' },
       ],
       workTitle: 'Experiência profissional',
-      workNote: 'Minha experiência profissional é na área comercial. Os sistemas que desenvolvi nasceram dela, mas não tive cargo de desenvolvedor.',
+      workNote: 'Minha experiência profissional é na área comercial. Os sistemas que idealizei nasceram dela, mas não tive cargo de desenvolvedor.',
       work: [
-        { when: 'set/2020 até hoje', what: 'Vendedor', where: 'Vardão Máquinas, Limeira', text: 'Loja familiar, revenda autorizada Husqvarna. Atendimento de balcão e vendas técnicas, orçamentos, negociações, compras e controle de estoque. Por iniciativa própria e em paralelo ao cargo, desenvolvi o Vardão Central e o site da empresa.' },
+        { when: 'set/2020 até hoje', what: 'Vendedor', where: 'Vardão Máquinas, Limeira', text: 'Loja familiar, revenda autorizada Husqvarna. Atendimento de balcão e vendas técnicas, orçamentos, negociações, compras e controle de estoque. Por iniciativa própria e em paralelo ao cargo, idealizei e conduzi o Vardão Central e criei o site da empresa.' },
         { when: 'set/2017 a set/2020', what: 'Auxiliar de estoque e vendas, depois Vendedor', where: 'Yamashita Tratores', text: 'Entrei como auxiliar em setembro de 2017 e fui promovido a vendedor em outubro do mesmo ano. Venda técnica de máquinas agrícolas.' },
       ],
       skillsTitle: 'Tecnologias',
@@ -416,7 +416,7 @@ export const content = {
       title: 'Matheus Francisco | Junior Full-Stack Developer',
       jobTitle: 'Junior Full-Stack Developer',
       description:
-        'Junior Full-Stack Developer in Limeira, Brazil. React, TypeScript, Node.js, Java, Spring Boot and PostgreSQL. I built, on my own, the management system a machinery dealership uses every day.',
+        'Junior Full-Stack Developer in Limeira, Brazil. React, TypeScript, Node.js, Java, Spring Boot and PostgreSQL. I conceived and led the management system a machinery dealership uses every day.',
       ogAlt: 'Matheus Francisco, Junior Full-Stack Developer, with the counter screen of Vardão Central, a system he built that is in daily use.',
     },
     ui: {
@@ -436,8 +436,8 @@ export const content = {
       place: 'Limeira, Brazil',
       availTag: 'Open to roles',
       availRoles: 'Junior Full-Stack and Java Backend',
-      lead: 'My experience brings technology and business together. I have worked at machinery dealership counters since 2017 and have been programming since 2022. At the store where I work, I built on my own the system that now runs the counter, sales, finance and inventory.',
-      leadShort: 'At machinery dealership counters since 2017 and programming since 2022. I built on my own the system the store where I work uses every day.',
+      lead: 'My experience brings technology and business together. I have worked at machinery dealership counters since 2017 and have been programming since 2022. At the store where I work, I conceived and led the system that now runs the counter, sales, finance and inventory.',
+      leadShort: 'At machinery dealership counters since 2017 and programming since 2022. I conceived and led the system the store where I work uses every day.',
       focus: 'My focus is full-stack application development, from the database to the interface.',
       facts: [
         ['Roles', 'Junior Full-Stack, Junior Java Backend, Junior Backend and Junior Software Developer'],
@@ -495,11 +495,11 @@ export const content = {
         name: 'Vardão Central',
         kind: 'Management system of a machinery dealership, in daily use',
         type: 'In daily use',
-        facts: ['Solo project, on my own initiative', 'In daily use', 'Started in August 2026', 'Private code'],
+        facts: ['Conceived and led by me, on my own initiative', 'In daily use', 'Started in August 2026', 'Private code'],
         problem:
           'To answer "which part is it and how much", the counter opened a PDF catalog, a price spreadsheet and an old ERP. A wrong part number led to a return, and sales and finance lived in another system.',
         role:
-          'I built the system on my own, on my own initiative and alongside my role as a Sales Representative: I gathered the needs in the store itself, turned them into business rules, designed the architecture and the database, implemented the front end and the API, wrote the tests and handle deployment and maintenance.',
+          'I conceived and led the system on my own initiative and alongside my role as a Sales Representative: I gathered the needs in the store itself and turned them into business rules and acceptance criteria. Implementation is done by AI agents under my specification and approval (harness engineering): I define the rules, approve the architecture and database decisions, and automated tests and CI are the gate for every change. I handle deployment and maintenance.',
         modules: [
           ['Counter', 'Search by part number, name, model or PNC, exploded catalog view and quotes as PDF or via WhatsApp.'],
           ['Sales', 'A CRM with a deal board, customer ranking, cross-selling and reactivation of idle customers.'],
@@ -703,9 +703,9 @@ export const content = {
         { when: '2022 to 2024', what: 'Technical course in Systems Development', where: 'SENAI "Luiz Varga", Limeira', text: 'Completed in December 2024. Capstone: Solidarity Economy, as a team.' },
       ],
       workTitle: 'Work experience',
-      workNote: 'My professional experience is in sales. The systems I built came out of it, but I have not held a developer position.',
+      workNote: 'My professional experience is in sales. The systems I conceived came out of it, but I have not held a developer position.',
       work: [
-        { when: 'Sep 2020 to today', what: 'Sales Representative', where: 'Vardão Máquinas, Limeira', text: 'Family-owned authorized Husqvarna dealer. Counter service and technical sales, quotes, negotiations, purchasing and inventory control. On my own initiative and alongside my role, I built Vardão Central and the company website.' },
+        { when: 'Sep 2020 to today', what: 'Sales Representative', where: 'Vardão Máquinas, Limeira', text: 'Family-owned authorized Husqvarna dealer. Counter service and technical sales, quotes, negotiations, purchasing and inventory control. On my own initiative and alongside my role, I conceived and led Vardão Central and created the company website.' },
         { when: 'Sep 2017 to Sep 2020', what: 'Stock and sales assistant, then Sales Representative', where: 'Yamashita Tratores', text: 'Joined as an assistant in September 2017 and was promoted to Sales Representative in October of the same year. Technical sales of farm machinery.' },
       ],
       skillsTitle: 'Technologies',
