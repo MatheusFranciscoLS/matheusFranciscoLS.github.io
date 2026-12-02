@@ -220,10 +220,10 @@ export const content = {
           kind: 'Agenda e fila de atendimento para estúdios de banho e tosa',
           type: 'Projeto pessoal',
           summary:
-            'O tutor agenda com o pet certo e o estúdio vê quem chegou, quem está no banho e quem já pode ser retirado. Dois pedidos para o mesmo horário nunca viram duas reservas, nem quando chegam juntos.',
+            'O tutor agenda com o pet certo e o estúdio vê quem chegou, quem está no banho e quem já pode ser retirado. A regra contra reservas sobrepostas fica no banco: quando dois pedidos para o mesmo horário chegam ao mesmo tempo, só um é confirmado.',
           did: [
             'Direção do produto e das regras: agenda, fila, ficha do pet, faltas, lista de espera e privacidade do tutor, com a qualidade de um sistema que um estúdio usaria no dia a dia.',
-            'API em Java 21 e Spring Boot, com Spring Security (JWT), JPA e Flyway. A trava contra reserva dupla fica no PostgreSQL (restrição de exclusão sobre intervalos de tempo) e foi provada com requisições simultâneas.',
+            'API em Java 21 e Spring Boot, com Spring Security (JWT), JPA e Flyway. A trava contra reserva dupla fica no PostgreSQL (restrição de exclusão sobre intervalos de tempo) e é validada por testes de integração com operações concorrentes.',
             'Construído com harness engineering: eu defino as regras e os critérios de aceite, e agentes de IA implementam e revisam sob a minha especificação e aprovação. Mais de 780 testes no back-end, testes de navegador e CI com seis verificações.',
           ],
           seen: 'Na demonstração dá para entrar como dona do estúdio, atendente ou tutora e ver a agenda do dia, a fila, o resumo e o agendamento pelo celular.',
@@ -559,10 +559,10 @@ export const content = {
           kind: 'Scheduling and attendance queue for pet grooming studios',
           type: 'Personal project',
           summary:
-            'The customer books with the right pet and the studio sees who arrived, who is being groomed and who is ready for pickup. Two requests for the same time slot never become two bookings, even when they arrive together.',
+            'The customer books with the right pet and the studio sees who arrived, who is being groomed and who is ready for pickup. The rule against overlapping bookings lives in the database: when two requests for the same time slot arrive at the same time, only one is confirmed.',
           did: [
             'Product and rules direction: agenda, queue, pet record, no-shows, waitlist and customer privacy, built to the quality of a system a studio would use every day.',
-            'Java 21 and Spring Boot API with Spring Security (JWT), JPA and Flyway. The guard against double booking lives in PostgreSQL (an exclusion constraint on time ranges) and was proven with simultaneous requests.',
+            'Java 21 and Spring Boot API with Spring Security (JWT), JPA and Flyway. The guard against double booking lives in PostgreSQL (an exclusion constraint on time ranges) and is validated by integration tests with concurrent operations.',
             'Built with harness engineering: I define the rules and acceptance criteria, and AI agents implement and review under my specification and approval. Over 780 back-end tests, browser tests and CI with six checks.',
           ],
           seen: 'In the demo you can sign in as the studio owner, an attendant or a customer and see the daily agenda, the queue, the summary and booking on a phone.',
