@@ -73,7 +73,7 @@ jobs:
           grep -q "https://flowbusiness.vercel.app/" dist/index.html
           grep -q "/estudo-de-caso-vardao-central/" dist/index.html
           test -s dist/fonts/archivo-var-sub.woff2
-          test -s dist/assets/og-matheus-francisco-v7.png
+          test -s dist/assets/og-matheus-francisco-v8.png
           grep -q "Junior Full-Stack Developer" dist/en/index.html
           grep -q '"jobTitle": "Junior Full-Stack Developer"' dist/en/index.html
           grep -q 'property="og:image:alt"' dist/index.html
