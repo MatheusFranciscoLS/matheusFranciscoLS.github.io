@@ -407,7 +407,7 @@ export const content = {
     footer: {
       text: 'Matheus Francisco, Limeira (SP).',
       source: 'Código deste site',
-      updated: 'Atualizado em dezembro de 2026.',
+      updated: 'Atualizado em 2026.',
     },
   },
 
@@ -746,7 +746,7 @@ export const content = {
     footer: {
       text: 'Matheus Francisco, Limeira, Brazil.',
       source: 'Source code of this site',
-      updated: 'Updated in December 2026.',
+      updated: 'Updated in 2026.',
     },
   },
 };
