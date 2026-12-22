@@ -1,15 +1,23 @@
 # Matheus Francisco: Portfólio
 
-Código do portfólio de [Matheus Francisco](https://matheusfranciscols.github.io), desenvolvedor full-stack júnior em Limeira, SP. O site apresenta seis projetos publicados, cada um com o problema que resolve, o que foi construído e como foi provado que funciona.
+**Desenvolvedor Full-Stack Júnior** (Java Backend e Full-Stack) em Limeira, SP. React, TypeScript, Node.js, Java, Spring Boot e PostgreSQL.
 
-## O que o site mostra
+**[Abrir o portfólio](https://matheusfranciscols.github.io)** · [English](https://matheusfranciscols.github.io/en/) · [Currículo (PDF)](https://matheusfranciscols.github.io/assets/curriculo-pt.pdf) · [LinkedIn](https://www.linkedin.com/in/matheusfranciscols)
 
-- **Verificação dos sites:** a primeira tela testa, no navegador de quem visita, o carregamento do favicon de cada endereço. É uma checagem simples de disponibilidade do recurso, não um monitoramento completo da saúde das aplicações.
-- **Vardão Central:** o sistema que uma revenda Husqvarna usa todos os dias (balcão, CRM, financeiro e estoque), desenvolvido individualmente por mim, por iniciativa própria e em paralelo ao meu cargo de Vendedor. Código privado; tem [estudo de caso](https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/).
-- **Site da Vardão Máquinas:** o site institucional da mesma empresa (A Vardão, assistência técnica, linhas de produtos e contato). Feito por iniciativa própria para a empresa onde trabalho. Código privado, da empresa; tem [estudo de caso](https://matheusfranciscols.github.io/estudo-de-caso-vardao-maquinas/).
-- **Plataforma IoT Industrial** e **BusinessFlow:** código aberto, com README e decisões técnicas. A Plataforma IoT também tem [estudo de caso](https://matheusfranciscols.github.io/estudo-de-caso-plataforma-iot/).
-- **Economia Solidária:** TCC do SENAI, feito em equipe (minha parte: o front-end em React).
-- Conteúdo completo em português e inglês, tema claro e escuro, currículo em PDF e navegação acessível.
+Este repositório é o código do site, que apresenta seis projetos.
+
+## Projetos
+
+| Projeto | O que é | Onde ver |
+| :--- | :--- | :--- |
+| **Vardão Central** | Sistema de gestão de uma revenda de máquinas, em uso diário: balcão, comercial, financeiro e estoque. Idealizado e conduzido por mim, por iniciativa própria e em paralelo ao cargo de Vendedor, com implementação por agentes de IA sob a minha especificação e aprovação. Código privado. | [Estudo de caso](https://matheusfranciscols.github.io/estudo-de-caso-vardao-central/) |
+| **Pelo & Ponto** | Agenda e fila de atendimento para estúdios de banho e tosa, em Java 21, Spring Boot e React. | [Demonstração](https://peloeponto.vercel.app) · [Código](https://github.com/MatheusFranciscoLS/peloeponto) |
+| **BusinessFlow** | SaaS multiempresa para escritórios de contabilidade. | [Demonstração](https://flowbusiness.vercel.app) · [Código](https://github.com/MatheusFranciscoLS/BusinessFlow) |
+| **Plataforma IoT Industrial** | Telemetria em tempo real com sensores simulados. | [Demonstração](https://plataforma-iot-industrial.vercel.app) · [Código](https://github.com/MatheusFranciscoLS/plataforma-iot-industrial) · [Estudo de caso](https://matheusfranciscols.github.io/estudo-de-caso-plataforma-iot/) |
+| **Site da Vardão Máquinas** | Site institucional da empresa onde trabalho, em Next.js. | [Site](https://vardaomaquinas.com.br) · [Estudo de caso](https://matheusfranciscols.github.io/estudo-de-caso-vardao-maquinas/) |
+| **Economia Solidária** | TCC do SENAI, feito em equipe (minha parte: o front-end em React). | [Demonstração](https://economia-solidaria-frontend.vercel.app) · [Código](https://github.com/MatheusFranciscoLS/ProjetoFinal) |
+
+O site tem conteúdo completo em português e inglês, tema claro e escuro, currículo em PDF e navegação acessível.
 
 ## Como é feito
 

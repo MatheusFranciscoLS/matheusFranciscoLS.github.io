@@ -164,7 +164,6 @@ function Hero({ t, lang }) {
           </p>
           <p className="hero__lead">{h.lead}</p>
           <p className="hero__lead hero__lead--short">{h.leadShort}</p>
-          <p className="hero__focus">{h.focus}</p>
           <div className="actions">
             <a className="btn btn--primary" href="#projetos">
               {h.primary}
@@ -224,17 +223,6 @@ function Hero({ t, lang }) {
           </figcaption>
         </figure>
       </div>
-
-      <div className="wrap">
-        <dl className="facts-strip">
-          {h.facts.map(([k, v]) => (
-            <div key={k}>
-              <dt>{k}</dt>
-              <dd>{v}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
     </section>
   );
 }
@@ -285,30 +273,6 @@ function Gallery({ items, label, note }) {
   );
 }
 
-function Index({ t, items }) {
-  const l = t.projects.labels;
-  return (
-    <nav className="index" aria-label={l.index}>
-      <div className="index__head" aria-hidden="true">
-        <span>{l.project}</span>
-        <span>{l.type}</span>
-        <span>{l.main}</span>
-      </div>
-      <ul>
-        {items.map((p) => (
-          <li key={p.id}>
-            <a href={`#${p.id}`}>
-              <span className="index__name">{p.name}</span>
-              <span className="index__type">{p.type}</span>
-              <span className="index__stack">{p.stack.slice(0, 4).join(', ')}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
-  );
-}
-
 function Featured({ t, p }) {
   const l = t.projects.labels;
   return (
@@ -335,49 +299,6 @@ function Featured({ t, p }) {
           <Gallery items={p.gallery} label={l.gallery} note={p.galleryNote} />
         </div>
 
-        <h4 className="feature__sub">{l.modules}</h4>
-        <dl className="modules">
-          {p.modules.map(([k, v]) => (
-            <div key={k}>
-              <dt>{k}</dt>
-              <dd>{v}</dd>
-            </div>
-          ))}
-        </dl>
-
-        <div className="feature__proof">
-          <div>
-            <h4>{l.rules}</h4>
-            <ul className="rules">
-              {p.rules.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
-          </div>
-          <div className="proof">
-            <h4>{l.tests}</h4>
-            <table className="tests">
-              <thead>
-                <tr>
-                  <th scope="col">{l.suite}</th>
-                  <th scope="col">{l.tool}</th>
-                  <th scope="col">{l.passed}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {p.tests.map(([s, tool, n]) => (
-                  <tr key={s}>
-                    <th scope="row">{s}</th>
-                    <td>{tool}</td>
-                    <td className="tests__n">{n}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <p className="fine">{p.testsNote}</p>
-          </div>
-        </div>
-
         <footer className="feature__foot">
           <ul className="chips" aria-label={l.stack}>
             {p.stack.map((s) => (
@@ -399,90 +320,39 @@ function Featured({ t, p }) {
   );
 }
 
-// Composição de telas reais: navegador + celular, várias telas sobrepostas ou uma tela só.
-function Media({ p, label }) {
-  if (p.gallery?.length) {
-    return (
-      <div className="media media--gallery">
-        <Gallery items={p.gallery} label={label} note={p.galleryNote} />
-      </div>
-    );
-  }
-  if (p.shots?.length) {
-    const [main, ...rest] = p.shots;
-    return (
-      <figure className="media">
-        <div className="stack">
-          <div className="browser stack__main">
-            <img src={main.src} alt={main.alt} width={main.w} height={main.h} loading="lazy" decoding="async" />
-          </div>
-          {rest.map((s, i) => (
-            <div className={`browser stack__small stack__small--${i + 1}`} key={s.src}>
-              <img src={s.src} alt={s.alt} width={s.w} height={s.h} loading="lazy" decoding="async" />
-            </div>
-          ))}
-        </div>
-        {p.shotsNote && <figcaption>{p.shotsNote}</figcaption>}
-      </figure>
-    );
-  }
-  return (
-    <figure className="media">
-      <div className={`device${p.phone ? '' : ' device--single'}`}>
-        <div className="browser device__main">
-          <img src={p.img} alt={p.imgAlt} width={p.w} height={p.h} loading="lazy" decoding="async" />
-        </div>
-        {p.phone && (
-          <div className="phone">
-            <img src={p.phone.src} alt={p.phoneAlt} width={p.phone.w} height={p.phone.h} loading="lazy" decoding="async" />
-          </div>
-        )}
-      </div>
-      {p.imgNote && <figcaption>{p.imgNote}</figcaption>}
-    </figure>
-  );
-}
-
-function Showcase({ t, p, flip }) {
+function Card({ t, p }) {
   const l = t.projects.labels;
-  const liveLabel = p.code ? l.demo : l.site;
   return (
-    <article className={`show${flip ? ' show--flip' : ''}`} id={p.id} aria-labelledby={`n-${p.id}`}>
-      <div className="wrap show__grid">
-        <Media p={p} label={`${l.screens} ${p.name}`} />
-        <div className="show__text">
-          <p className="eyebrow">{p.context}</p>
-          <h3 id={`n-${p.id}`}>{p.name}</h3>
-          <p className="show__kind">{p.kind}</p>
-          <p className="show__summary">{p.summary}</p>
-          <h4>{l.did}</h4>
-          <ul className="ticks">
-            {p.did.map((x) => (
-              <li key={x}>{x}</li>
-            ))}
-          </ul>
-          {p.seen && <p className="show__seen">{p.seen}</p>}
-          <ul className="chips chips--quiet" aria-label={l.stack}>
-            {p.stack.map((s) => (
-              <li key={s}>{s}</li>
-            ))}
-          </ul>
-          {p.demoNote && <p className="note">{p.demoNote}</p>}
-          <div className="actions">
-            {p.study && (
-              <a className="btn btn--primary" href={p.study}>
-                {l.study}
-              </a>
-            )}
-            <Out className={p.study ? 'btn' : 'btn btn--primary'} href={p.live} t={t}>
-              {liveLabel}
+    <article className="card" id={p.id} aria-labelledby={`n-${p.id}`}>
+      <div className="browser card__shot">
+        <img src={p.img} alt={p.imgAlt} width={p.w} height={p.h} loading="lazy" decoding="async" />
+      </div>
+      <div className="card__text">
+        <p className="eyebrow">{p.context}</p>
+        <h3 id={`n-${p.id}`}>{p.name}</h3>
+        <p className="card__kind">{p.kind}</p>
+        <p>{p.summary}</p>
+        <p className="card__role">{p.role}</p>
+        <ul className="chips chips--quiet" aria-label={l.stack}>
+          {p.stack.slice(0, 5).map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        </ul>
+        {p.demoNote && <p className="fine">{p.demoNote}</p>}
+        <div className="actions">
+          <Out className="btn btn--primary" href={p.live} t={t}>
+            {p.code ? l.demo : l.site}
+          </Out>
+          {p.study && (
+            <a className="btn" href={p.study}>
+              {l.study}
+            </a>
+          )}
+          {p.code && (
+            <Out className="btn btn--ghost" href={p.code} t={t}>
+              {l.code}
             </Out>
-            {p.code && (
-              <Out className="btn btn--ghost" href={p.code} t={t}>
-                {l.code}
-              </Out>
-            )}
-          </div>
+          )}
         </div>
       </div>
     </article>
@@ -491,7 +361,6 @@ function Showcase({ t, p, flip }) {
 
 function Projects({ t }) {
   const s = t.projects;
-  const all = [s.featured, ...s.items];
   return (
     <section className="projects" id="projetos" aria-labelledby="h-projetos">
       <div className="wrap">
@@ -499,12 +368,13 @@ function Projects({ t }) {
           <h2 id="h-projetos">{s.title}</h2>
           <p>{s.intro}</p>
         </div>
-        <Index t={t} items={all} />
       </div>
       <Featured t={t} p={s.featured} />
-      {s.items.map((p, i) => (
-        <Showcase key={p.id} t={t} p={p} flip={i % 2 === 1} />
-      ))}
+      <div className="wrap cards">
+        {s.items.map((p) => (
+          <Card key={p.id} t={t} p={p} />
+        ))}
+      </div>
       <div className="wrap">
         <p className="more">
           {s.more} <Out href={`${LINKS.github}?tab=repositories`} t={t}>{s.moreLink}</Out>
@@ -514,60 +384,8 @@ function Projects({ t }) {
   );
 }
 
-const START = 2017;
-const END = 2029;
-const NOW = 2026.86;
-const pos = (y) => `${(((y === 'now' ? NOW : y) - START) / (END - START)) * 100}%`;
-const span = (a, b) => `${(((b === 'now' ? NOW : b) - a) / (END - START)) * 100}%`;
-
-function Gantt({ tl }) {
-  const years = [];
-  for (let y = START; y < END; y++) years.push(y);
-  return (
-    <div className="gantt" style={{ '--now': pos('now') }}>
-      <h3 className="sub">{tl.title}</h3>
-      <div className="gantt__axis" aria-hidden="true">
-        <span />
-        <div className="gantt__years">
-          {years.map((y) => (
-            <span key={y} style={{ left: pos(y) }}>
-              {y}
-            </span>
-          ))}
-        </div>
-      </div>
-      {tl.groups.map((g) => (
-        <div className="gantt__group" key={g.name}>
-          <p className="gantt__name">{g.name}</p>
-          <ul>
-            {g.rows.map((r) => (
-              <li className="gantt__row" key={r.label}>
-                <p className="gantt__label">
-                  <strong>{r.label}</strong> <span>{r.when}</span>
-                </p>
-                <div className="gantt__track" aria-hidden="true">
-                  {r.at ? (
-                    <i className="gantt__dot" style={{ left: pos(r.at) }} />
-                  ) : (
-                    <>
-                      <i className="gantt__bar" style={{ left: pos(r.from), width: span(r.from, r.to) }} />
-                      {r.planned && <i className="gantt__bar gantt__bar--planned" style={{ left: pos('now'), width: span(NOW, r.planned) }} />}
-                    </>
-                  )}
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-      <p className="fine">{tl.note}</p>
-    </div>
-  );
-}
-
 function Path({ t }) {
   const p = t.path;
-  const m = t.method;
   return (
     <section className="path" id="trajetoria" aria-labelledby="h-trajetoria">
       <div className="wrap">
@@ -575,8 +393,6 @@ function Path({ t }) {
           <h2 id="h-trajetoria">{p.title}</h2>
           <p>{p.intro}</p>
         </div>
-
-        <Gantt tl={p.timeline} />
 
         <div className="path__cols">
           <div>
@@ -606,18 +422,6 @@ function Path({ t }) {
           </div>
         </div>
 
-        <div className="lessons">
-          <h3 className="sub">{m.title}</h3>
-          <ul>
-            {m.items.map((x) => (
-              <li key={x.title}>
-                <h4>{x.title}</h4>
-                <p>{x.text}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-
         <div className="path__cols">
           <div>
             <h3 className="sub">{p.skillsTitle}</h3>
@@ -631,7 +435,12 @@ function Path({ t }) {
             </dl>
           </div>
           <div>
-            <h3 className="sub">{p.coursesTitle}</h3>
+            <details className="more-courses">
+              <summary className="sub">
+                <h3>
+                  {p.coursesTitle} ({p.courses.length})
+                </h3>
+              </summary>
             <ul className="courses">
               {p.courses.map(([name, info]) => (
                 <li key={name}>
@@ -640,6 +449,7 @@ function Path({ t }) {
                 </li>
               ))}
             </ul>
+            </details>
           </div>
         </div>
       </div>
